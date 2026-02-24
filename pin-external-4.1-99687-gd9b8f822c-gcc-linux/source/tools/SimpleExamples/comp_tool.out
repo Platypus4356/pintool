@@ -1,0 +1,227 @@
+[Alert] 23 testSuppa2.c Call to unsafe string function: strcpy
+[Alert] 26 testSuppa2.c Call to unsafe string function: strcat
+[Alert] 29 testSuppa2.c Call to unsafe string function: sprintf
+[Alert] Unknown Unknown Call to unsafe string function: vsprintf
+[Alert] 10 testSuppa2.c Call to unsafe string function: vsprintf
+[Alert] 36 testSuppa2.c Call to unsafe string function: gets
+---------- Instruction Analysis ----------
+Total Instructions: 153306
+Branch Instructions: 30604
+Call Instructions: 975
+Return Instructions: 970
+
+---------- Memory Analysis ----------
+Total Memory Reads: 35263
+Total Memory Writes: 13458
+Total Bytes Read: 181154
+Total Bytes Written: 105754
+
+---------- Function Call Analysis ----------
+Routine:                    strcmp Address: 0x7b33f7a9b220 Count: 162
+Routine:               do_lookup_x Address: 0x7b33f7a7f3f0 Count: 96
+Routine:       _dl_lookup_symbol_x Address: 0x7b33f7a800d0 Count: 96
+Routine:               check_match Address: 0x7b33f7a7f240 Count: 94
+Routine:         __tunable_get_val Address: 0x7b33f7a8bd70 Count: 33
+Routine:         _IO_file_overflow Address: 0x7b33e368cdc0 Count: 33
+Routine:          __minimal_malloc Address: 0x7b33f7a813d0 Count: 19
+Routine: intel_check_word.constprop.0 Address: 0x7b33f7a8cc10 Count: 15
+Routine:          _dl_name_match_p Address: 0x7b33f7a81690 Count: 12
+Routine:  handle_intel.constprop.0 Address: 0x7b33f7a8cf10 Count: 12
+Routine:                     index Address: 0x7b33f7a9e810 Count: 12
+Routine:                    strlen Address: 0x7b33f7a9ea40 Count: 11
+Routine:          _dl_cache_libcmp Address: 0x7b33f7a8a630 Count: 11
+Routine:   _dl_hwcaps_split_masked Address: 0x7b33f7a92220 Count: 11
+Routine:                    memcpy Address: 0x7b33f7a9efb0 Count: 10
+Routine:                   mempcpy Address: 0x7b33f7a9efa0 Count: 9
+Routine:        _IO_default_xsputn Address: 0x7b33e368ddc0 Count: 9
+Routine:          __minimal_calloc Address: 0x7b33f7a814f0 Count: 9
+Routine:          rtld_mutex_dummy Address: 0x7b33f7a89080 Count: 8
+Routine:                    mmap64 Address: 0x7b33f7a9aca0 Count: 8
+Routine:          __strchrnul_avx2 Address: 0x7b33e379d4c0 Count: 8
+Routine:      dfs_traversal.part.0 Address: 0x7b33f7a87620 Count: 7
+Routine:       _dl_hwcaps_contains Address: 0x7b33f7a92160 Count: 6
+Routine:                    memset Address: 0x7b33f7a9f1a0 Count: 6
+Routine:    __GI___tunable_set_val Address: 0x7b33f7a8b820 Count: 5
+Routine: __GI___libc_cleanup_push_defer Address: 0x7b33e36911c0 Count: 5
+Routine:       __vfprintf_internal Address: 0x7b33e3675030 Count: 5
+Routine: __libc_cleanup_pop_restore Address: 0x7b33e3691200 Count: 5
+Routine:                  _IO_setb Address: 0x7b33e368dc20 Count: 4
+Routine:    _dl_check_map_versions Address: 0x7b33f7a89df0 Count: 4
+Routine:      lookup_malloc_symbol Address: 0x7b33f7a924e0 Count: 4
+Routine:  _dl_find_object_from_map Address: 0x7b33f7a791f0 Count: 4
+Routine:        __pread64_nocancel Address: 0x7b33f7a9ab90 Count: 4
+Routine:                  mprotect Address: 0x7b33f7a9ad20 Count: 4
+Routine:            _dl_setup_hash Address: 0x7b33f7a87530 Count: 4
+Routine:              _IO_do_write Address: 0x7b33e368c930 Count: 4
+Routine:       _dl_relocate_object Address: 0x7b33f7a84d60 Count: 3
+Routine:                     write Address: 0x7b33e37148f0 Count: 3
+Routine:          call_init.part.0 Address: 0x7b33f7a7a3e0 Count: 3
+Routine:            _IO_file_write Address: 0x7b33e368aec0 Count: 3
+Routine:           _IO_file_xsputn Address: 0x7b33e368b600 Count: 3
+Routine:               _int_malloc Address: 0x7b33e36a39b0 Count: 3
+Routine:        _dl_audit_objclose Address: 0x7b33f7a8f570 Count: 3
+Routine:            _dl_new_object Address: 0x7b33f7a81990 Count: 3
+Routine:         _dl_lookup_direct Address: 0x7b33f7a810b0 Count: 3
+Routine: _dl_add_to_namespace_list Address: 0x7b33f7a818f0 Count: 3
+Routine:   _dl_audit_activity_nsid Address: 0x7b33f7a8f250 Count: 3
+Routine:                    printf Address: 0x7b33e36606f0 Count: 3
+Routine:            _IO_doallocbuf Address: 0x7b33e368dc90 Count: 2
+Routine: _dl_runtime_resolve_xsavec Address: 0x7b33f7a89d30 Count: 2
+Routine:       _IO_file_doallocate Address: 0x7b33e367eb10 Count: 2
+Routine:        _IO_default_setbuf Address: 0x7b33e368e3b0 Count: 2
+Routine:              _IO_old_init Address: 0x7b33e368e5e0 Count: 2
+Routine:               _IO_no_init Address: 0x7b33e368e650 Count: 2
+Routine:         _dl_audit_objopen Address: 0x7b33f7a8f450 Count: 2
+Routine:             _dl_sort_maps Address: 0x7b33f7a87730 Count: 2
+Routine: _IO_str_init_static_internal Address: 0x7b33e368f9b0 Count: 2
+Routine:                 _dl_fixup Address: 0x7b33f7a86e70 Count: 2
+Routine:       _dl_catch_exception Address: 0x7b33f7a912e0 Count: 2
+Routine:            __GI___fstat64 Address: 0x7b33f7a9a880 Count: 2
+Routine:                 fstatat64 Address: 0x7b33f7a9a8d0 Count: 2
+Routine:     __GI___close_nocancel Address: 0x7b33f7a9a9d0 Count: 2
+Routine:        __default_morecore Address: 0x7b33e36a25b0 Count: 2
+Routine:            _dl_map_object Address: 0x7b33f7a7e410 Count: 2
+Routine:             _IO_file_sync Address: 0x7b33e368a430 Count: 2
+Routine: _dl_process_pt_gnu_property Address: 0x7b33f7a7cb60 Count: 2
+Routine:             __libc_malloc Address: 0x7b33e36a50a0 Count: 2
+Routine:             _dl_dst_count Address: 0x7b33f7a7be70 Count: 2
+Routine:             _IO_file_stat Address: 0x7b33e368aeb0 Count: 2
+Routine:                 __fstat64 Address: 0x7b33e3713d50 Count: 2
+Routine:                   fstatat Address: 0x7b33e3713db0 Count: 2
+Routine:     _dlfo_process_initial Address: 0x7b33f7a79260 Count: 2
+Routine:           _IO_file_setbuf Address: 0x7b33e368a5a0 Count: 2
+Routine:                       brk Address: 0x7b33e371a8a0 Count: 2
+Routine:                      sbrk Address: 0x7b33e371a8e0 Count: 2
+Routine:         __open64_nocancel Address: 0x7b33f7a9aae0 Count: 2
+Routine:                   openaux Address: 0x7b33f7a77460 Count: 2
+Routine:          __GI___sigsetjmp Address: 0x7b33f7a9aef0 Count: 2
+Routine:          _dl_debug_update Address: 0x7b33f7a77310 Count: 2
+Routine:             __strlen_avx2 Address: 0x7b33e379d8a0 Count: 2
+Routine:      __GI__dl_debug_state Address: 0x7b33f7a77300 Count: 2
+Routine:                  .plt.sec Address: 0x7b33f7a76050 Count: 2
+Routine: __mempcpy_avx_unaligned_erms Address: 0x7b33e37a0840 Count: 2
+Routine: __memcpy_avx_unaligned_erms Address: 0x7b33e37a0880 Count: 1
+Routine:             __strcpy_avx2 Address: 0x7b33e379ed70 Count: 1
+Routine:  _dl_call_libc_early_init Address: 0x7b33f7a760d0 Count: 1
+Routine:             __strcat_avx2 Address: 0x7b33e379dcf0 Count: 1
+Routine:            __strrchr_avx2 Address: 0x7b33e379d6d0 Count: 1
+Routine:      _dl_debug_initialize Address: 0x7b33f7a77360 Count: 1
+Routine:             __memchr_avx2 Address: 0x7b33e3799380 Count: 1
+Routine:       _dl_map_object_deps Address: 0x7b33f7a77840 Count: 1
+Routine:               __init_misc Address: 0x7b33e3725970 Count: 1
+Routine:                      read Address: 0x7b33e3714850 Count: 1
+Routine:       _dlfo_sort_mappings Address: 0x7b33f7a79780 Count: 1
+Routine:      _dl_find_object_init Address: 0x7b33f7a79830 Count: 1
+Routine:                  _dl_fini Address: 0x7b33f7a7a040 Count: 1
+Routine:       __unregister_atfork Address: 0x7b33e36eadd0 Count: 1
+Routine:                     _init Address: 0x652a6bdbf000 Count: 1
+Routine:   open_verify.constprop.0 Address: 0x7b33f7a7a940 Count: 1
+Routine:                     _exit Address: 0x7b33e36eac00 Count: 1
+Routine:            _dl_init_paths Address: 0x7b33f7a7c710 Count: 1
+Routine:        tcache_init.part.0 Address: 0x7b33e36a4990 Count: 1
+Routine:    _dl_map_object_from_fd Address: 0x7b33f7a7cbd0 Count: 1
+Routine:                 sysmalloc Address: 0x7b33e36a30d0 Count: 1
+Routine:      ptmalloc_init.part.0 Address: 0x7b33e36a19b0 Count: 1
+Routine:      pthread_mutex_unlock Address: 0x7b33e3699a70 Count: 1
+Routine:        pthread_mutex_lock Address: 0x7b33e3697ef0 Count: 1
+Routine:               _IO_cleanup Address: 0x7b33e368eb50 Count: 1
+Routine:       _IO_flush_all_lockp Address: 0x7b33e368e8e0 Count: 1
+Routine:         _IO_default_uflow Address: 0x7b33e368dd60 Count: 1
+Routine:            __minimal_free Address: 0x7b33f7a81530 Count: 1
+Routine: _dl_sysdep_read_whole_file Address: 0x7b33f7a81600 Count: 1
+Routine:                   __uflow Address: 0x7b33e368da40 Count: 1
+Routine: __GI__IO_switch_to_get_mode Address: 0x7b33e368d720 Count: 1
+Routine:        _IO_file_underflow Address: 0x7b33e368cab0 Count: 1
+Routine:             _IO_file_read Address: 0x7b33e368b930 Count: 1
+Routine:              _IO_vsprintf Address: 0x7b33e36819c0 Count: 1
+Routine:       __vsprintf_internal Address: 0x7b33e36818e0 Count: 1
+Routine:                  _IO_gets Address: 0x7b33e3680520 Count: 1
+Routine:        _dl_sort_maps_init Address: 0x7b33f7a87700 Count: 1
+Routine:               _IO_getline Address: 0x7b33e3680510 Count: 1
+Routine: _dl_tls_static_surplus_init Address: 0x7b33f7a88020 Count: 1
+Routine:      _dl_assign_tls_modid Address: 0x7b33f7a880b0 Count: 1
+Routine:          _dl_count_modids Address: 0x7b33f7a881c0 Count: 1
+Routine:   _dl_determine_tlsoffset Address: 0x7b33f7a88230 Count: 1
+Routine:  _dl_allocate_tls_storage Address: 0x7b33f7a88410 Count: 1
+Routine: __GI__dl_allocate_tls_init Address: 0x7b33f7a884f0 Count: 1
+Routine:       _dl_add_to_slotinfo Address: 0x7b33f7a88e00 Count: 1
+Routine:          _IO_getline_info Address: 0x7b33e3680370 Count: 1
+Routine:         __tls_pre_init_tp Address: 0x7b33f7a89090 Count: 1
+Routine:             __tls_init_tp Address: 0x7b33f7a890f0 Count: 1
+Routine:                   sprintf Address: 0x7b33e3660880 Count: 1
+Routine:                _itoa_word Address: 0x7b33e365a230 Count: 1
+Routine:    _dl_check_all_versions Address: 0x7b33f7a8a590 Count: 1
+Routine:                 getrandom Address: 0x7b33e3646c70 Count: 1
+Routine:     _dl_load_cache_lookup Address: 0x7b33f7a8a710 Count: 1
+Routine:          _dl_unload_cache Address: 0x7b33f7a8b2d0 Count: 1
+Routine:     __GI___call_tls_dtors Address: 0x7b33e3645d60 Count: 1
+Routine:      __GI___tunables_init Address: 0x7b33f7a8b970 Count: 1
+Routine:            __cxa_finalize Address: 0x7b33e36459a0 Count: 1
+Routine: get_common_indices.constprop.0 Address: 0x7b33f7a8c5e0 Count: 1
+Routine: get_common_cache_info.constprop.0 Address: 0x7b33f7a8c780 Count: 1
+Routine:              __cxa_atexit Address: 0x7b33e36458c0 Count: 1
+Routine:              __new_exitfn Address: 0x7b33e36456d0 Count: 1
+Routine: update_active.constprop.0 Address: 0x7b33f7a8d010 Count: 1
+Routine: init_cpu_features.constprop.0 Address: 0x7b33f7a8d530 Count: 1
+Routine:  __x86_cpu_features_ifunc Address: 0x7b33f7a8e780 Count: 1
+Routine: _dl_x86_init_cpu_features Address: 0x7b33f7a8e7b0 Count: 1
+Routine:             _dl_cet_check Address: 0x7b33f7a8eb80 Count: 1
+Routine:    _dl_audit_activity_map Address: 0x7b33f7a8f170 Count: 1
+Routine:                      exit Address: 0x7b33e36455f0 Count: 1
+Routine:       __run_exit_handlers Address: 0x7b33e3645390 Count: 1
+Routine:                   _setjmp Address: 0x7b33e36421e0 Count: 1
+Routine:         _dl_audit_preinit Address: 0x7b33f7a8f660 Count: 1
+Routine:     _dl_next_ld_env_entry Address: 0x7b33f7a90f90 Count: 1
+Routine:             __sigjmp_save Address: 0x7b33e3642190 Count: 1
+Routine:         _dl_receive_error Address: 0x7b33f7a91420 Count: 1
+Routine:      _dl_important_hwcaps Address: 0x7b33f7a91480 Count: 1
+Routine: _dl_hwcaps_subdirs_active Address: 0x7b33f7a91ff0 Count: 1
+Routine:          _dl_hwcaps_split Address: 0x7b33f7a920c0 Count: 1
+Routine:               __sigsetjmp Address: 0x7b33e3642110 Count: 1
+Routine:         __libc_start_main Address: 0x7b33e3629dc0 Count: 1
+Routine:  __rtld_malloc_init_stubs Address: 0x7b33f7a922e0 Count: 1
+Routine:    __libc_start_call_main Address: 0x7b33e3629d10 Count: 1
+Routine:   __rtld_malloc_init_real Address: 0x7b33f7a925b0 Count: 1
+Routine:         __rtld_mutex_init Address: 0x7b33f7a927e0 Count: 1
+Routine:          _dl_sysdep_start Address: 0x7b33f7a93440 Count: 1
+Routine:  _dl_sysdep_start_cleanup Address: 0x7b33f7a93880 Count: 1
+Routine:    _dl_discover_osversion Address: 0x7b33f7a93a40 Count: 1
+Routine:                  init_tls Address: 0x7b33f7a94d10 Count: 1
+Routine:        version_check_doit Address: 0x7b33f7a94ef0 Count: 1
+Routine:                 _dl_start Address: 0x7b33f7a95030 Count: 1
+Routine:                   dl_main Address: 0x7b33f7a958e0 Count: 1
+Routine:                     __brk Address: 0x7b33f7a99a80 Count: 1
+Routine:                    __sbrk Address: 0x7b33f7a99ab0 Count: 1
+Routine:    check_stdfiles_vtables Address: 0x7b33e3629ca0 Count: 1
+Routine:               _init_first Address: 0x7b33e3629c30 Count: 1
+Routine:                    access Address: 0x7b33f7a9a9a0 Count: 1
+Routine:                      .plt Address: 0x7b33e3628000 Count: 1
+Routine:                     _fini Address: 0x652a6bdbf410 Count: 1
+Routine:           __read_nocancel Address: 0x7b33f7a9ab60 Count: 1
+Routine:                      main Address: 0x652a6bdbf2df Count: 1
+Routine: __libc_scratch_buffer_set_array_size Address: 0x7b33f7a9abf0 Count: 1
+Routine:          trigger_vsprintf Address: 0x652a6bdbf209 Count: 1
+Routine:                    munmap Address: 0x7b33f7a9acf0 Count: 1
+Routine:               frame_dummy Address: 0x652a6bdbf200 Count: 1
+Routine:     __do_global_dtors_aux Address: 0x652a6bdbf1c0 Count: 1
+Routine:                    strdup Address: 0x7b33f7a9b1c0 Count: 1
+Routine:        register_tm_clones Address: 0x652a6bdbf180 Count: 1
+Routine:                      bcmp Address: 0x7b33f7a9e410 Count: 1
+Routine:      deregister_tm_clones Address: 0x652a6bdbf150 Count: 1
+Routine:                    _start Address: 0x652a6bdbf120 Count: 1
+Routine:                  .plt.sec Address: 0x652a6bdbf0b0 Count: 1
+Routine:                  .plt.got Address: 0x652a6bdbf0a0 Count: 1
+Routine:                  _dl_init Address: 0x7b33f7a7a4d0 Count: 1
+
+---------- Top 10 Frequent Instructions ----------
+Opcode:             MOV Count: 36363
+Opcode:             ADD Count: 18046
+Opcode:             CMP Count: 17550
+Opcode:              JZ Count: 14292
+Opcode:             JNZ Count: 11053
+Opcode:            TEST Count: 10837
+Opcode:           MOVZX Count: 7815
+Opcode:             LEA Count: 4771
+Opcode:            PUSH Count: 3831
+Opcode:             AND Count: 3605
+

@@ -1,0 +1,12 @@
+Pin based Dynamic Instrumentation
+
+Instructions
+
+Create a pin tool that counts:
+1. Total instructions
+2. Branch, call, and return instructions
+3. Total memory reads, writes
+4. Total bytes read and written
+5. Count the number of times each function is called
+6. Top 10 most frequently executed instructions
+7. Detect unsafe string functions
